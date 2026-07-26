@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-canvas: 156 24% 8%;
+  --color-velvet: 154 31% 11%;
+  --color-paper: 44 39% 92%;
+  --color-ink: 160 16% 14%;
+  --color-muted: 42 17% 68%;
+  --color-gold: 42 48% 66%;
+  --color-champagne: 39 56% 82%;
+  --color-emerald: 154 38% 24%;
+  --color-blush: 2 35% 82%;
+  --color-border: 42 42% 64%;
+  --color-input: 42 24% 78%;
+  --font-display: "Playfair Display", "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-script: "Cormorant Garamond", "Bodoni 72", "Didot", Georgia, serif;
+  --font-sans: Inter, "Segoe UI", Arial, sans-serif;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: auto;
+  background: hsl(var(--color-canvas));
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
+  background:
+    linear-gradient(180deg, hsl(var(--color-canvas)), hsl(var(--color-velvet)) 48%, hsl(152 31% 7%)),
+    hsl(var(--color-canvas));
+  color: hsl(var(--color-paper));
+  font-family: var(--font-sans), sans-serif;
+}
+
+::selection {
+  background: hsl(var(--color-gold) / 0.34);
+  color: hsl(var(--color-paper));
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid hsl(var(--color-gold));
+  outline-offset: 4px;
+}
+
+.gold-text {
+  background: linear-gradient(100deg, hsl(var(--color-champagne)), hsl(var(--color-gold)), hsl(var(--color-paper)));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.foil-border {
+  border: 1px solid hsl(var(--color-gold) / 0.36);
+  box-shadow: inset 0 0 0 1px hsl(var(--color-paper) / 0.04), 0 30px 100px hsl(0 0% 0% / 0.32);
+}
+
+.paper-surface {
+  background:
+    linear-gradient(180deg, hsl(var(--color-paper) / 0.96), hsl(42 36% 87% / 0.96)),
+    hsl(var(--color-paper));
+  color: hsl(var(--color-ink));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
