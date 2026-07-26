@@ -127,12 +127,7 @@ export const invitationContent: InvitationContent = {
     directionsUrl: "https://www.google.com/maps/place/The+Adithya+Grand+Pure+Veg+Restaurant/@12.3457002,76.629818,17z/data=!4m6!3m5!1s0x3baf7b311cb6ed25:0x8b8431c7e42e8baa!8m2!3d12.3457002!4d76.629818!16s%2Fg%2F11wm_qb3mt?entry=ttu&g_ep=EgoyMDI2MDcyMi4wIKXMDSoASAFQAw%3D%3D"
   },
   gallery: [
-    { src: "/assets/gallery/1.jpeg", alt: "Engaged couple portrait in a glowing floral frame", width: 360, height: 640 },
-    { src: "/assets/gallery/2.jpeg", alt: "Couple under a festive balloon arch", width: 360, height: 640 },
-    { src: "/assets/gallery/3.jpeg", alt: "Close memory with a warm candid smile", width: 360, height: 640 },
-    { src: "/assets/gallery/4.jpeg", alt: "Selfie-style portrait at a temple entrance", width: 360, height: 640 },
-    { src: "/assets/gallery/5.jpeg", alt: "Casual rooftop moment together at dusk", width: 360, height: 640 },
-    { src: "/assets/gallery/6.jpeg", alt: "Celebration moment by the cake table", width: 360, height: 640 }
+    { src: "/assets/gallery/1.jpeg", alt: "Engaged couple portrait in a glowing floral frame", width: 360, height: 640 }
   ],
   rsvp: {
     title: "Kindly Respond",

@@ -16,6 +16,7 @@
   --color-input: 42 24% 78%;
   --font-display: "Playfair Display", "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --font-script: "Cormorant Garamond", "Bodoni 72", "Didot", Georgia, serif;
+  --font-cursive: "Great Vibes", "Brush Script MT", "Segoe Script", cursive;
   --font-sans: Inter, "Segoe UI", Arial, sans-serif;
   color-scheme: dark;
 }
@@ -83,6 +84,10 @@ select:focus-visible {
     linear-gradient(180deg, hsl(var(--color-paper) / 0.96), hsl(42 36% 87% / 0.96)),
     hsl(var(--color-paper));
   color: hsl(var(--color-ink));
+}
+
+.font-cursive {
+  font-family: var(--font-cursive);
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -1,8 +1,15 @@
 import type { Metadata, Viewport } from "next";
 import type { PropsWithChildren } from "react";
+import { Great_Vibes } from "next/font/google";
 import { AppProviders } from "@/components/providers/AppProviders";
 import { invitationContent } from "@/config/content";
 import "./globals.css";
+
+const greatVibes = Great_Vibes({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-cursive"
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
@@ -24,7 +31,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: PropsWithChildren) {
   return (
-    <html lang="en">
+    <html lang="en" className={greatVibes.variable}>
       <body>
         <AppProviders>{children}</AppProviders>
       </body>

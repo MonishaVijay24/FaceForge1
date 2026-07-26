@@ -14,7 +14,6 @@ export function HeroSection() {
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
   const imageY = useTransform(scrollYProgress, [0, 1], ["0%", "13%"]);
   const cardY = useTransform(scrollYProgress, [0, 1], ["0%", "-5%"]);
-  const names = invitationContent.couple.names.split("");
 
   return (
     <section ref={ref} id="invitation" className="relative min-h-svh overflow-hidden px-5 py-10 sm:px-8">
@@ -43,19 +42,15 @@ export function HeroSection() {
             <p className="mt-6 font-sans text-[0.78rem] font-semibold uppercase tracking-[0.34em] text-emerald/90">
               Engagement Party Of
             </p>
-            <h1 className="mt-6 font-script text-6xl font-light leading-none text-ink sm:text-7xl" aria-label={invitationContent.couple.names}>
-              {names.map((letter, index) => (
-                <motion.span
-                  key={`${letter}-${index}`}
-                  initial={{ opacity: 0, y: 24, filter: "blur(8px)" }}
-                  animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-                  transition={{ delay: 0.05 * index, duration: motionTimings.standard, ease: eases.hush }}
-                  aria-hidden
-                >
-                  {letter}
-                </motion.span>
-              ))}
-            </h1>
+            <motion.h1
+              className="mt-6 font-cursive text-[4.3rem] leading-[0.9] text-ink sm:text-[5.4rem]"
+              aria-label={invitationContent.couple.names}
+              initial={{ opacity: 0, y: 24, filter: "blur(8px)" }}
+              animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+              transition={{ duration: motionTimings.standard, ease: eases.hush }}
+            >
+              {invitationContent.couple.names}
+            </motion.h1>
             <GoldDivider label="Save the Date" />
             <p className="mt-6 font-display text-3xl text-ink">{invitationContent.couple.dateLabel}</p>
             <p className="mt-5 font-sans text-[0.68rem] font-semibold uppercase tracking-[0.3em] text-ink/85">
