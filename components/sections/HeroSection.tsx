@@ -3,11 +3,11 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import Image from "next/image";
 import { useRef } from "react";
-import { FloralParallax } from "@/components/animation/FloralParallax";
-import { Button } from "@/components/ui/Button";
-import { GoldDivider } from "@/components/ui/GoldDivider";
 import { invitationContent } from "@/config/content";
 import { eases, motionTimings } from "@/config/animations";
+import { Button } from "@/components/ui/Button";
+import { FloralParallax } from "@/components/animation/FloralParallax";
+import { GoldDivider } from "@/components/ui/GoldDivider";
 
 export function HeroSection() {
   const ref = useRef<HTMLElement>(null);
@@ -58,7 +58,7 @@ export function HeroSection() {
               <br />
               {invitationContent.couple.city}
             </p>
-            <Button className="mt-8" onClick={() => document.getElementById("venue")?.scrollIntoView({ behavior: "smooth" })}>
+            <Button className="mt-8" onClick={() => document.getElementById("countdown")?.scrollIntoView({ behavior: "smooth" })}>
               Scroll down for venue
             </Button>
           </div>

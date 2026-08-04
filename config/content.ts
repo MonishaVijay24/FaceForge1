@@ -92,7 +92,7 @@ export const invitationContent: InvitationContent = {
   },
   countdown: {
     target: "2026-08-23T18:00:00+05:30",
-    label: "Until the evening begins"
+    label: "Until the event begins"
   },
   events: [
     {
@@ -103,7 +103,7 @@ export const invitationContent: InvitationContent = {
       time: "11:00 AM onwards",
       venue: "The Adithya Grand Restaurant",
       address: "Mysore, Karnataka",
-      description: "An intimate ceremony followed by dinner beneath ivory florals.",
+      description: "An intimate ceremony followed by lunch beneath ivory florals.",
       icon: "ring"
     },
     {

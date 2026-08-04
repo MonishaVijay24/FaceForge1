@@ -9,7 +9,6 @@ import { EventDetailsSection } from "@/components/sections/EventDetailsSection";
 import { FooterSection } from "@/components/sections/FooterSection";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { MusicToggle } from "@/components/sections/MusicToggle";
-import { MemoriesSection } from "@/components/sections/GallerySection";
 import { VenueSection } from "@/components/sections/VenueSection";
 
 export default function Home() {
@@ -34,7 +33,6 @@ export default function Home() {
         <HeroSection />
         <CountdownSection />
         <EventDetailsSection />
-        <MemoriesSection />
         <VenueSection />
         <FooterSection />
       </div>
